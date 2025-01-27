@@ -9,7 +9,7 @@ The Simple Network Monitor Protocol is a protocol that allows for network monito
 
 ### Interesting Topics From This Lab/Lecture
 
-* One thing that I wanted to address in this lab was an issue I had with ssh. At a point, I had to ssh from mgmt01 > ad01 and it failed. I tried to create a firewall rule on ad01 that would allow TCP traffic over port 22, but that also failed. After some light research, I found that Windows Core (the OS on ad01) does not by default have ssh capabilities because it does not have OpenSSH installed. I was able to follow a guide and use the following commands to resolve my issue:
+* One thing that I wanted to address in this lab was an issue I had with ssh. At a point, I had to ssh from mgmt01 > ad01 and it failed. I tried to create a firewall rule on ad01 that would allow TCP traffic over port 22, but that also failed. After some light research, I found that Windows Core (the OS on ad01) does not by default have ssh capabilities because it does not have OpenSSH installed. I was able to follow a guide and use the following commands through Powershell to resolve my issue:
      1. `New-NetFirewallRule -DisplayName 'ssh' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22`
      2. `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
      3. `Start-Service sshd`
