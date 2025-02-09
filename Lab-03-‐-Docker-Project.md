@@ -7,6 +7,8 @@ This lab involved getting traefik and mySQL to run in a docker container. "Traef
 2. Check the status of docker
 3. Ensure that a sudo user can access and print the version information for docker
 4. Follow step 1 on this [guide](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04)
+
+### Instructions - This project
 5. Create a directory for your docker project (I named mine docker_proj)
 6. In that directory, create a file called docker-compose.yml
 7. Put the text from the following [link](https://github.com/fosamil0x/SYS-265-SP25/commit/15831ae94eea83634b38df5cce22ccf5d9ff7e6b) in that file. 
