@@ -16,6 +16,7 @@ Netplan was easy enough to use after finding proper documentation. I thought of 
       - to: default
         via: 10.0.5.2
       nameservers:
+       search: [luc.local]
        addresses: [10.0.5.5]`
 
 ### Adding a sudo user
